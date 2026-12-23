@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人像摄影实战教程_人像布光与拍摄技巧_自然人像后期调色教程</title>
+<meta name="description" content="人像摄影实战教程，系统讲解自然人像布光、镜头选择、姿势引导与后期调色，含窗帘光与闪光灯案例，助你拍出自然通透的实战人像。">
+<meta name="keywords" content="人像摄影实战教程,人像布光,自然人像,拍摄技巧,后期调色">
+<meta name="author" content="暮光影像社">
+<meta property="og:title" content="人像摄影实战教程 - 暮光影像社">
+<meta property="og:description" content="从布光、镜头到姿势引导与后期调色的人像摄影实战教程，含大量实拍案例与参数建议。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.muguang-photo.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "人像摄影实战教程",
+  "alternateName": "暮光影像社",
+  "url": "https://www.muguang-photo.example/",
+  "description": "专注自然人像的人像摄影实战教程品牌，提供布光、拍摄、后期调色的系统课程与实拍案例。",
+  "foundingDate": "2019-05-18",
+  "email": "hello@muguang-photo.example",
+  "sameAs": ["https://www.muguang-photo.example/weibo", "https://www.muguang-photo.example/video"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-deep:#14413f;
+  --brand-soft:#e3f1ef;
+  --accent:#d9822b;
+  --ink:#1b2426;
+  --ink-2:#41525a;
+  --line:#d7e2e1;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,65,63,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.75rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.14rem;color:var(--brand-deep);letter-spacing:.3px;}
+.logo .dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#43a9a0);display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;box-shadow:0 6px 14px rgba(31,111,107,.28);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center;}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .25s,color .25s,transform .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;transform:translateY(-1px);}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 82% -10%,#cfe9e6 0%,transparent 60%),linear-gradient(180deg,#eef6f5,#f4f8f7);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;margin:.6rem 0 1rem;color:var(--brand-deep);letter-spacing:-.5px;}
+.hero .eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  padding:.3rem .85rem;border-radius:999px;font-size:.84rem;font-weight:700;letter-spacing:.4px;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(31,111,107,.26);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line);}
+.hero-stats div{min-width:88px;}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2;}
+.hero-stats span{font-size:.84rem;color:var(--ink-2);}
+
+/* sections */
+section{padding:3.4rem 0;}
+.sec-head{max-width:60ch;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-deep);margin:0 0 .5rem;}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.97rem;}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:1.2px;text-transform:uppercase;margin-bottom:.35rem;}
+
+/* grid cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfdad7;}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft);}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--brand-deep);}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px solid var(--line);font-size:.84rem;color:var(--ink-2);}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.24rem .7rem;font-size:.78rem;cursor:pointer;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* filter bar */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.4rem .8rem;flex:1 1 240px;max-width:340px;
+}
+.search-box input{border:0;outline:0;background:transparent;font-size:.94rem;width:100%;color:var(--ink);}
+.search-box svg{flex:0 0 auto;opacity:.55;}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin-left:auto;}
+.empty{padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;transition:transform .3s,box-shadow .3s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;top:-14px;left:1.1rem;background:var(--brand);color:#fff;
+  font-size:.82rem;font-weight:800;padding:.15rem .6rem;border-radius:8px;letter-spacing:.5px;
+}
+.step h3{margin:.5rem 0 .45rem;font-size:1.02rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* light split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split h3{color:var(--brand-deep);font-size:1.15rem;margin:1.2rem 0 .5rem;}
+.split h3:first-child{margin-top:0;}
+.split p{color:var(--ink-2);font-size:.95rem;margin:.4rem 0;}
+.mini-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.mini-list li{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem;
+  font-size:.9rem;color:var(--ink-2);display:flex;gap:.6rem;
+}
+.mini-list li::before{content:"◆";color:var(--brand);font-size:.7rem;line-height:1.9;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.2rem .2rem;transition:border-color .25s,box-shadow .25s;
+}
+details[open]{border-color:#bfdad7;box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);padding:.85rem 1rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";font-size:1.25rem;color:var(--brand);font-weight:400;transition:transform .25s;}
+details[open] summary::after{content:"–";}
+details p{margin:0 1rem 1rem;color:var(--ink-2);font-size:.93rem;}
+
+/* article */
+.article-wrap{display:grid;grid-template-columns:2fr 1fr;gap:2rem;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;
+}
+.article h2{font-size:clamp(1.35rem,2.4vw,1.75rem);color:var(--brand-deep);margin:0 0 .4rem;}
+.article h3{font-size:1.1rem;color:var(--brand-deep);margin:1.8rem 0 .5rem;}
+.article p{color:var(--ink-2);font-size:.96rem;}
+.article blockquote{
+  margin:1.4rem 0;padding:1rem 1.2rem;border-left:4px solid var(--brand);
+  background:var(--brand-soft);border-radius:0 10px 10px 0;color:var(--brand-deep);font-size:.95rem;
+}
+.article-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid var(--line);align-items:center;}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.45rem .95rem;font-size:.87rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px);}
+.act[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.act.is-liked{background:#fdeee0;border-color:var(--accent);color:#a35f16;}
+.act.is-saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.sidebar{display:grid;gap:1.2rem;align-content:start;}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.3rem;}
+.panel h3{margin:0 0 .8rem;font-size:1rem;color:var(--brand-deep);}
+.panel ol,.panel ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.9rem;display:grid;gap:.5rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tags a{background:var(--brand-soft);color:var(--brand-deep);border-radius:8px;padding:.25rem .6rem;font-size:.82rem;font-weight:600;}
+.tags a:hover{background:var(--brand);color:#fff;text-decoration:none;}
+
+/* timeline */
+.timeline{position:relative;margin-top:1.6rem;padding-left:1.6rem;border-left:2px dashed #c2d9d6;}
+.timeline-item{position:relative;padding:0 0 1.6rem .4rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.98rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline-item h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-deep);}
+.timeline-item span{font-size:.8rem;color:var(--accent);font-weight:700;}
+.timeline-item p{margin:.3rem 0 0;font-size:.9rem;color:var(--ink-2);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#1f6f6b 60%,#2c8f88);
+  color:#fff;border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1.4fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(20,65,63,.25);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem);color:#fff;}
+.cta p{margin:0;color:#d9efec;font-size:.95rem;}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);}
+.cta .btn-primary:hover{background:var(--accent);color:#fff;}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff;}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff;color:#fff;}
+
+/* footer */
+.site-foot{background:#123536;color:#bfd6d4;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem;}
+.site-foot h4{color:#fff;margin:0 0 .7rem;font-size:.98rem;letter-spacing:.3px;}
+.site-foot p{font-size:.9rem;color:#a9c6c4;margin:.25rem 0;}
+.site-foot ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem;}
+.site-foot a{color:#cfe6e4;}
+.site-foot a:hover{color:#fff;}
+.foot-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb1ae;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#123536;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 28px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(18,53,54,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;backdrop-filter:blur(3px);
+}
+.modal.open{display:flex;}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);border:1px solid var(--line);max-height:88vh;overflow:auto;
+}
+.modal-card h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.15rem;}
+.modal-card p{font-size:.93rem;color:var(--ink-2);}
+.modal-card label{display:block;font-size:.85rem;font-weight:700;color:var(--ink);margin:.9rem 0 .3rem;}
+.modal-card input,.modal-card textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;font-size:.92rem;color:var(--ink);
+}
+.modal-card textarea{min-height:96px;resize:vertical;}
+.modal-foot{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem;}
+.modal-close{position:sticky;top:0;float:right;background:transparent;border:0;font-size:1.3rem;color:var(--ink-2);cursor:pointer;}
+
+/* to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,111,107,.35);opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0;}
+  .article-wrap{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;text-align:left;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .nav{display:none;flex-direction:column;align-items:stretch;width:100%;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem;margin-top:.4rem;box-shadow:var(--shadow);}
+  .nav.open{display:flex;}
+  .nav a{padding:.65rem .8rem;border-radius:10px;}
+  .head-inner{padding:.6rem 0;}
+  .split{grid-template-columns:1fr;}
+  .hero-stats{gap:1rem;}
+  section{padding:2.4rem 0;}
+  .article{padding:1.3rem;}
+  .cta{padding:1.6rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .filter-note{margin-left:0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="人像摄影实战教程首页">
+      <span class="dot">人像</span>
+      <span>人像摄影实战教程</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#courses" class="active">实战课程</a>
+      <a href="#lighting">布光技巧</a>
+      <a href="#workflow">拍摄流程</a>
+      <a href="#article">调研笔记</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">自然光人像 · 实战导向</span>
+        <h1>人像摄影实战教程：从布光到后期的完整拍摄路径</h1>
+        <p class="lead">这是一套面向真实拍摄场景的人像摄影实战教程。我们把窗帘光、窗边逆光、单灯柔光与夜景街拍拆成可复用的步骤，让每一张照片都从现场判断开始，而不是从滤镜开始。无论你使用微单还是手机，都能沿着清晰流程完成一次稳定出片。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">开始学习实战课程</a>
+          <a class="btn btn-ghost" href="#lighting">查看布光案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>可复现实拍案例</span></div>
+          <div><strong>36</strong><span>布光与配色模板</span></div>
+          <div><strong>4.9</strong><span>学员完成度评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=70" alt="窗边自然光下的人像摄影实战示例，模特侧脸受柔光照射" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">实战课程</span>
+        <h2>按场景拆解的人像摄影实战教程</h2>
+        <p>每个模块都对应一个具体拍摄现场，配有光线判断、相机参数区间、引导话术与后期方向。你可以按标签筛选，也可以直接搜索场景关键词快速定位。</p>
+      </div>
+
+      <div class="filters">
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <input id="searchInput" type="search" placeholder="搜索场景，如窗帘光、夜景、柔光箱" aria-label="搜索实战课程">
+        </div>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="natural" aria-pressed="false">自然光</button>
+        <button class="chip" data-filter="flash" aria-pressed="false">闪光灯</button>
+        <button class="chip" data-filter="night" aria-pressed="false">夜景</button>
+        <button class="chip" data-filter="indoor" aria-pressed="false">室内</button>
+        <span class="filter-note" id="filterNote">共 6 个模块</span>
+      </div>
+
+      <div class="cards" id="courseCards">
+
+        <article class="card" data-cat="natural indoor">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="窗帘光人像摄影实战拍摄现场，人物靠近白纱窗" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>窗帘光人像：最简单的柔光来源</h3>
+            <p>用白纱窗帘把硬光变成大面积柔光，重点讲解测光位置、曝光补偿和肤色还原，适合第一次拍自然人像的学员。</p>
+            <div class="card-meta">
+              <span>自然光 · 约 35 分钟</span>
+              <button class="chip" data-like aria-pressed="false">👍 <span class="count">86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="natural">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70" alt="黄金时刻逆光人像摄影实战，人物发丝边缘被夕阳照亮" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>逆光人像：发丝光与轮廓控制</h3>
+            <p>拆解日落前一小时的测光顺序，如何保住高光同时让面部不过暗，以及反光板与补光灯的取舍。</p>
+            <div class="card-meta">
+              <span>自然光 · 约 40 分钟</span>
+              <button class="chip" data-like aria-pressed="false">👍 <span class="count">141</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="flash indoor">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=70" alt="单灯柔光箱人像摄影实战棚拍示例，人物半身肖像" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>单灯柔光箱：室内人像的稳定下限</h3>
+            <p>一支灯、一块柔光箱，讲清主灯角度、灯距与背景分离的关系，并用三组参数覆盖常见肤色需求。</p>
+            <div class="card-meta">
+              <span>闪光灯 · 约 45 分钟</span>
+              <button class="chip" data-like aria-pressed="false">👍 <span class="count">173</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="flash indoor">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=800&q=70" alt="双灯人像布光案例，侧逆光勾勒人物肩部轮廓" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>双灯人像布光：主光加轮廓光</h3>
+            <p>在单灯基础上增加一支带束光筒的轮廓灯，讲清光比控制与背景亮度平衡，适合进阶提升画面层次。</p>
+            <div class="card-meta">
+              <span>闪光灯 · 约 50 分钟</span>
+              <button class="chip" data-like aria-pressed="false">👍 <span class="count">97</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="城市夜景人像摄影实战，人物站在霓虹灯牌前" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>城市夜景人像：混合光源的取舍</h3>
+            <p>霓虹、路灯与橱窗三种光源同时存在时的白平衡策略，以及如何在慢门与人物清晰之间取得平衡。</p>
+            <div class="card-meta">
+              <span>夜景 · 约 55 分钟</span>
+              <button class="chip" data-like aria-pressed="false">👍 <span class="count">129</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="indoor natural">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=70" alt="室内窗边坐姿人像摄影实战，人物在浅色墙面旁侧坐" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>窗边坐姿引导：让被摄者放松</h3>
+            <p>用坐姿、手部动作和视线方向降低镜头压力，配合一支中焦镜头刻画自然神态与服装纹理。</p>
+            <div class="card-meta">
+              <span>室内 · 约 38 分钟</span>
+              <button class="chip" data-like aria-pressed="false">👍 <span class="count">115</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的实战模块，试试「窗帘光」「夜景」或「柔光箱」。</div>
+    </div>
+  </section>
+
+  <!-- Lighting -->
+  <section id="lighting">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">布光技巧</span>
+        <h2>人像布光：先判断现场，再决定补光</h2>
+        <p>布光不是把灯摆好就结束，而是先判断现场光的方向与硬度，再决定是否需要补、补多少。以下两种最常见的实战布光路径，覆盖了大部分室内外拍摄需求。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516708996984-96e58b1b0361?auto=format&fit=crop&w=900&q=70" alt="室内窗帘光布光现场，柔光箱与反光板配合拍摄人像" loading="lazy" width="900" height="640">
+        </figure>
+        <div>
+          <h3>路径一：窗帘光为主，反光板为辅</h3>
+          <p>把窗户当柔光箱使用，人物正面斜对光源约 45 度，暗侧用白色反光板抬升两档左右的补光，肤色更容易获得自然过渡。</p>
+          <h3>路径二：单灯加白墙反射</h3>
+          <p>在没有窗户的房间，用一支灯打向白色墙面形成大面积漫反射，能获得接近窗光的柔和效果，同时保留可控的明暗节奏。</p>
+          <ul class="mini-list">
+            <li>先看光源位置，再决定人物朝向，避免一开始就搬灯。</li>
+            <li>曝光以面部受光区为准，高光保留细节优先。</li>
+            <li>背景亮度控制在比面部低一档左右，画面会更透气。</li>
+            <li>补光宁少勿多，保留暗侧层次比全面提亮更耐看。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workflow -->
+  <section id="workflow">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">拍摄流程</span>
+        <h2>一次完整人像拍摄的四步流程</h2>
+        <p>把复杂的人像摄影实战教程压缩成可执行的四个阶段，每个阶段都有明确交付物，避免在现场反复试错。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>踩点与预判</h3>
+          <p>提前确认光线方向、背景杂色与可用反射面，记录一天中光线变化最快的时间段，为正式拍摄留出调整余量。</p>
+        </div>
+        <div class="step">
+          <h3>设定与试拍</h3>
+          <p>先用中性灰卡或白墙确认白平衡与曝光基准，再让被摄者进入画面完成三张试拍，确认肤色与背景分离度。</p>
+        </div>
+        <div class="step">
+          <h3>引导与拍摄</h3>
+          <p>用连续的小指令替代抽象形容词，例如「肩膀放松、视线看向镜头左侧」，在动作变化中抓取自然表情。</p>
+        </div>
+        <div class="step">
+          <h3>筛选与调色</h3>
+          <p>先按神态与对焦筛片，再统一色温与肤色曲线；人像后期以还原真实肤色为主，避免过度调整饱和度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Article -->
+  <section id="article">
+    <div class="wrap">
+      <div class="article-wrap">
+        <article class="article">
+          <span class="tag">调研笔记</span>
+          <h2>自然人像拍摄的现场判断方法</h2>
+          <p>把人像摄影实战教程落到一次真实拍摄上，最容易出现的问题往往不是设备，而是现场判断顺序混乱。有人先设参数再找光，有人先摆姿势再考虑背景，结果拍了几十张仍然没有满意的一张。</p>
+
+          <h3>先确定主光，再确定人物位置</h3>
+          <p>进入现场后先抬头找光源：窗户、门口、天空反光、灯具方向。确定主光之后，让人物相对于主光调整位置，比移动灯具更快也更自然。若是阴天或傍晚，天空本身就是巨大的柔光箱，人物面向亮部、暗侧靠环境漫反射补光，往往能直接得到干净的人像。</p>
+
+          <h3>曝光以肤色为中心</h3>
+          <p>人像曝光和风光不同，重点在于面部中间调是否准确。用点测光或面部识别测光锁定受光面，再根据高光情况做小幅负补偿。宁可在暗侧保留一些层次，也不要把面部推到过曝，因为肤色一旦失去过渡，后期很难救回。</p>
+
+          <blockquote>实战中记住一句话：先让光站对位置，再让人站进光里，最后才是按下快门。</blockquote>
+
+          <h3>镜头与视角的选择</h3>
+          <p>50mm 到 85mm 的焦段在室内外人像中都较为稳定，透视自然、背景压缩适度。环境人像的实战教程里，35mm 常被用来带出场景信息，但需要注意靠近主体时面部畸变，人物尽量放在画面中部区域。</p>
+
+          <h3>动作引导的实操技巧</h3>
+          <p>与其说「自然一点」，不如给出可执行的微动作：重心放在一只脚上、手扶衣领、慢慢向镜头转肩。连续拍摄时保持快门节奏，让被摄者忘记被观察，往往能在第三到第五张出现最松弛的表情。</p>
+
+          <h3>后期调色的克制度</h3>
+          <p>自然人像后期调色的核心是统一色温与肤色曲线。先校正白平衡，再单独处理橙色与红色明度，保证肤色不偏黄不偏青。人像摄影实战教程不建议大幅拉高饱和度，保留服装与环境的低饱和余量，画面会更耐看。</p>
+
+          <div class="article-actions">
+            <button class="act" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">248</span></button>
+            <button class="act" id="saveBtn" aria-pressed="false">🔖 收藏</button>
+            <button class="act" id="copyBtn">🔗 复制链接</button>
+            <button class="act" id="shareBtn">📤 分享提示</button>
+            <button class="act" id="authorBtn">👤 作者信息</button>
+          </div>
+        </article>
+
+        <aside class="sidebar">
+          <div class="panel">
+            <h3>本节要点</h3>
+            <ol>
+              <li>先找主光，再放人物。</li>
+              <li>测光锁定面部受光区。</li>
+              <li>暗侧留层次，高光保细节。</li>
+              <li>引导用动作，不用形容词。</li>
+              <li>调色统一色温，肤色优先。</li>
+            </ol>
+          </div>
+          <div class="panel">
+            <h3>实战标签</h3>
+            <div class="tags">
+              <a href="#courses">人像摄影实战教程</a>
+              <a href="#lighting">人像布光</a>
+              <a href="#workflow">拍摄流程</a>
+              <a href="#faq">后期调色</a>
+              <a href="#courses">自然光人像</a>
+              <a href="#courses">夜景人像</a>
+            </div>
+          </div>
+          <div class="panel">
+            <h3>更新动态</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span>2026-11-28</span>
+                <h3>新增夜色街拍补光案例</h3>
+                <p>整理了三组混合色温下的白平衡处理思路。</p>
+              </div>
+              <div class="timeline-item">
+                <span>2026-11-12</span>
+                <h3>窗帘光模块完成重构</h3>
+                <p>补充了反光板距离与亮度关系的对照示例。</p>
+              </div>
+              <div class="timeline-item">
+                <span>2026-10-30</span>
+                <h3>发布姿势引导话术清单</h3>
+                <p>覆盖室内坐姿与户外行走两类常见拍摄。</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2>学习人像摄影实战教程前，你可能想知道的</h2>
+        <p>以下问题来自学员在布光、设备与后期环节中最常遇到的困惑，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>只有一台微单和套机镜头，能完成这套实战教程吗？</summary>
+          <p>可以。整套内容优先强调光线判断与构图引导，套机镜头在窗帘光和窗边人像中完全够用。若后续需要更强的背景分离，再考虑补充一支大光圈定焦即可。</p>
+        </details>
+        <details>
+          <summary>没有柔光箱，用台灯能拍出类似的人像布光吗？</summary>
+          <p>可以通过白墙反射或白色描图纸柔化台灯光线，关键是增大发光面积并控制色温一致。实战中先保证主光方向稳定，效果比堆叠设备更重要。</p>
+        </details>
+        <details>
+          <summary>逆光人像总是面部发灰，应该怎么调整？</summary>
+          <p>先锁定面部曝光的中间调，再让高光略过一点点；同时用白色反光板从暗侧补光。若现场风大不便使用反光板，可让人物稍微侧身，让面部转向环境亮部。</p>
+        </details>
+        <details>
+          <summary>后期调色如何避免肤色发黄或发青？</summary>
+          <p>先在统一色温后校正整体白平衡，再单独调整橙色与红色的色相与明度。建议逐张对比原图，控制调整幅度，保持皮肤质感与过渡。</p>
+        </details>
+        <details>
+          <summary>夜景人像总是糊片，应该优先改哪一项？</summary>
+          <p>先确认快门是否足够保证人物清晰，再考虑感光度与补光。慢门只适合有支撑的静态姿势，行走中的夜景人像应优先提高补光、适度提高感光度来换取清晰度。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入实战练习，完成一次完整的人像拍摄</h2>
+          <p>留下你的拍摄场景与设备信息，我们会推荐对应的实战教程模块与练习清单，帮助你从第一张试拍走到稳定出片。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="signupBtn">提交学习需求</button>
+          <button class="btn btn-ghost" id="reportBtn">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>人像摄影实战教程</h4>
+        <p>专注自然人像的布光方法、拍摄流程与后期调色，用可复现的实战案例陪伴每一次按下快门。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#courses">实战课程</a></li>
+          <li><a href="#lighting">布光技巧</a></li>
+          <li><a href="#workflow">拍摄流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>学习支持</h4>
+        <ul>
+          <li><a href="#article">调研笔记</a></li>
+          <li><a href="#contact">联系咨询</a></li>
+          <li><a href="#courses">场景检索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 人像摄影实战教程 · 暮光影像社</span>
+      <span>人像布光 · 自然人像 · 拍摄技巧 · 后期调色</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<!-- 作者信息弹窗 -->
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-card">
+    <button class="modal-close" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="authorTitle">作者信息</h3>
+    <p><strong>林见山</strong>，人像摄影师与课程主讲，长期从事自然人像与窗帘光拍摄实践，负责本套人像摄影实战教程的案例整理与教学编写。擅长把复杂布光拆解为现场可直接执行的步骤。</p>
+    <p>拍摄方向：自然光人像、室内单灯布光、城市夜景人像。</p>
+    <div class="modal-foot">
+      <button class="btn btn-primary" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<!-- 学习需求 / 投稿入口弹窗 -->
+<div class="modal" id="signupModal" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+  <div class="modal-card">
+    <button class="modal-close" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="signupTitle">提交学习需求</h3>
+    <p>告诉我们你的拍摄场景与常用设备，我们会匹配对应的实战教程模块。</p>
+    <label for="sceneInput">拍摄场景</label>
+    <input id="sceneInput" type="text" placeholder="例如：室内窗帘光、户外逆光">
+    <label for="gearInput">常用设备</label>
+    <textarea id="gearInput" placeholder="例如：微单 + 50mm 定焦，或手机拍摄"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="signupSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-card">
+    <button class="modal-close" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>如果教程内容有误或案例说明不清，欢迎告诉我们，我们会核对后更新。</p>
+    <label for="reportInput">反馈内容</label>
+    <textarea id="reportInput" placeholder="请描述具体模块与问题"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" data-close>关闭</button>
+      <button class="btn btn-primary" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 卡片筛选 + 搜索 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseCards .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filters .chip[data-filter]'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeFilter === 'all') || cat.indexOf(activeFilter) !== -1;
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '共 ' + visible + ' 个模块';
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim() !== ''){
+      // 搜索时自动回到全部标签，避免标签与关键词冲突导致结果为空
+      activeFilter = 'all';
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false'); });
+    }
+  });
+
+  /* ---------- 卡片点赞 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = n - 1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = n + 1;
+        toast('已记录这个模块的实用反馈');
+      }
+    });
+  });
+
+  /* ---------- 文章点赞 / 收藏 ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(likeCount.textContent, 10);
+    if(pressed){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('is-liked');
+      likeCount.textContent = n - 1;
+    }else{
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('is-liked');
+      likeCount.textContent = n + 1;
+      toast('感谢点赞，已加入你的学习反馈');
+    }
+  });
+
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var pressed = saveBtn.getAttribute('aria-pressed') === 'true';
+    if(pressed){
+      saveBtn.setAttribute('aria-pressed','false');
+      saveBtn.classList.remove('is-saved');
+      saveBtn.innerHTML = '🔖 收藏';
+      toast('已取消收藏');
+    }else{
+      saveBtn.setAttribute('aria-pressed','true');
+      saveBtn.classList.add('is-saved');
+      saveBtn.innerHTML = '🔖 已收藏';
+      toast('已收藏这篇调研笔记');
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0] + '#article';
+    var ok = function(){ toast('链接已复制，可分享给拍摄伙伴'); };
+    var fail = function(){ toast('复制失败，请手动复制地址栏链接'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok).catch(function(){
+        fallbackCopy(url) ? ok() : fail();
+      });
+    }else{
+      fallbackCopy(url) ? ok() : fail();
+    }
+  });
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var done = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return done;
+    }catch(e){ return false; }
+  }
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('分享提示：可将本文链接发给伙伴，一起对照练习布光');
+  });
+
+  /* ---------- 弹窗控制 ---------- */
+  var modals = Array.prototype.slice.call(document.querySelectorAll('.modal'));
+  function openModal(el){
+    el.classList.add('open');
+    var focusable = el.querySelector('input, textarea, button');
+    if(focusable) focusable.focus();
+  }
+  function closeAllModals(){
+    modals.forEach(function(m){ m.classList.remove('open'); });
+  }
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal(document.getElementById('authorModal'));
+  });
+  document.getElementById('signupBtn').addEventListener('click', function(){
+    openModal(document.getElementById('signupModal'));
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal(document.getElementById('reportModal'));
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', closeAllModals);
+  });
+  modals.forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeAllModals();
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAllModals();
+  });
+
+  /* ---------- 弹窗提交 ---------- */
+  document.getElementById('signupSubmit').addEventListener('click', function(){
+    var scene = document.getElementById('sceneInput').value.trim();
+    if(!scene){
+      toast('请先填写拍摄场景，方便我们匹配模块');
+      return;
+    }
+    closeAllModals();
+    toast('已收到你的学习需求，我们会推荐对应实战模块');
+    document.getElementById('sceneInput').value = '';
+    document.getElementById('gearInput').value = '';
+  });
+
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var content = document.getElementById('reportInput').value.trim();
+    if(!content){
+      toast('请填写反馈内容');
+      return;
+    }
+    closeAllModals();
+    toast('反馈已提交，感谢你的核对与建议');
+    document.getElementById('reportInput').value = '';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function onScroll(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        if(window.scrollY > 560){
+          toTop.classList.add('show');
+        }else{
+          toTop.classList.remove('show');
+        }
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['courses','lighting','workflow','article','faq','contact']
+    .map(function(id){ return document.getElementById(id); })
+    .filter(Boolean);
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+})();
+</script>
+</body>
+</html>
